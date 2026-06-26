@@ -20,7 +20,7 @@ This is the **admin dashboard only**. It does not include the public-facing port
 | Icons                | Lucide React                                    |
 | HTTP Client          | Axios (pre-configured, ready for real API)      |
 | Notifications        | Sonner (toasts)                                 |
-| Theme                | next-themes (light / dark / system)             |
+| Theme                | next-themes (light / dark )                     |
 
 ---
 
@@ -85,7 +85,7 @@ Open [http://localhost:3000](http://localhost:3000) (or whichever port you choos
 The dashboard ships with mock authentication. Use these credentials on the login page:
 
 ```
-Email:    admin@furqan-ahmad.dev
+Email:    admin@ripon.dev.cv
 Password: ChangeMe@123
 ```
 

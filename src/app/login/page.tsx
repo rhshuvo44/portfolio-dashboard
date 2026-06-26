@@ -32,7 +32,7 @@ export default function LoginPage() {
   const form = useForm<LoginFormValues>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
-      email: "admin@furqan-ahmad.dev",
+      email: "admin@ripon.dev.cv",
       password: "",
       remember: true,
     },
@@ -142,7 +142,7 @@ export default function LoginPage() {
 
           <div className="rounded-md border bg-muted/40 p-3 text-xs text-muted-foreground">
             <p className="font-medium text-foreground">Demo credentials</p>
-            <p>Email: admin@furqan-ahmad.dev</p>
+            <p>Email: admin@ripon.dev.cv</p>
             <p>Password: ChangeMe@123</p>
           </div>
         </form>
