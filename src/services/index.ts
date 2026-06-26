@@ -1,0 +1,11 @@
+export * as authService from "./auth.service";
+export * as profileService from "./profile.service";
+export * as skillsService from "./skills.service";
+export * as projectsService from "./projects.service";
+export * as experienceService from "./experience.service";
+export * as educationService from "./education.service";
+export * as certificationsService from "./certifications.service";
+export * as testimonialsService from "./testimonials.service";
+export * as messagesService from "./messages.service";
+export * as settingsService from "./settings.service";
+export * as dashboardService from "./dashboard.service";
