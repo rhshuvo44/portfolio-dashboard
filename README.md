@@ -1,8 +1,8 @@
-# Portfolio CMS Dashboard
+# Nexus Admin Dashboard
 
-A modern, premium admin dashboard for managing every section of a developer portfolio website — built with **Next.js 15 (App Router), TypeScript, Tailwind CSS, and Shadcn UI**.
+A modern, premium admin dashboard template for managing every section of a developer portfolio website — built with **Next.js 15 (App Router), TypeScript, Tailwind CSS, and Shadcn UI**.
 
-This is the **admin dashboard only**. It does not include the public-facing portfolio website or the backend API — it's built to be connected to a real backend later (see [Connecting a Real Backend](#connecting-a-real-backend) below). Right now, everything runs on realistic **mock data** held in memory, so the whole dashboard is fully interactive and works completely offline (no external network calls — even avatars and thumbnails are generated locally as inline SVGs).
+This is the **admin dashboard only**. It is a premium template ready for resale or integration into any portfolio project. It does not include the public-facing portfolio website or the backend API — it's built to be connected to a real backend later (see [Connecting a Real Backend](#connecting-a-real-backend) below). Right now, everything runs on realistic **mock data** held in memory, so the whole dashboard is fully interactive and works completely offline (no external network calls — even avatars and thumbnails are generated locally as inline SVGs).
 
 ---
 
@@ -85,8 +85,8 @@ Open [http://localhost:3000](http://localhost:3000) (or whichever port you choos
 The dashboard ships with mock authentication. Use these credentials on the login page:
 
 ```
-Email:    admin@ripon.dev.cv
-Password: ChangeMe@123
+Email:    admin@example.com
+Password: demo123
 ```
 
 Auth state is stored in `localStorage` and persists across reloads. Logging out clears it and redirects to `/login`.

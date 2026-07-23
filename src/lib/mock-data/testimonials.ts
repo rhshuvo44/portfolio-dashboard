@@ -9,7 +9,7 @@ export const mockTestimonials: Testimonial[] = [
     designation: "Product Manager",
     company: "BrightWave Inc.",
     review:
-      "Ripon delivered our platform ahead of schedule with exceptional code quality. Communication was clear throughout the project.",
+      "The team delivered our platform ahead of schedule with exceptional code quality. Communication was clear throughout the project.",
     rating: 5,
     image: generateAvatarPlaceholder("Sarah Johnson", 150),
     order: 1,
@@ -20,7 +20,7 @@ export const mockTestimonials: Testimonial[] = [
     designation: "CTO",
     company: "Nexus Labs",
     review:
-      "One of the most reliable developers I have worked with. He understood our requirements quickly and built a robust, scalable solution.",
+      "One of the most reliable developers I have worked with. They understood our requirements quickly and built a robust, scalable solution.",
     rating: 5,
     image: generateAvatarPlaceholder("David Chen", 150),
     order: 2,
@@ -41,7 +41,7 @@ export const mockTestimonials: Testimonial[] = [
     designation: "Engineering Lead",
     company: "Vertex Systems",
     review:
-      "Ripon's API design made our frontend integration painless. Documentation was thorough and the code was easy to extend.",
+      "The API design made our frontend integration painless. Documentation was thorough and the code was easy to extend.",
     rating: 5,
     image: generateAvatarPlaceholder("Michael Okafor", 150),
     order: 4,

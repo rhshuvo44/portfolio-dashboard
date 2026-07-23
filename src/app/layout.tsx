@@ -3,8 +3,8 @@ import "./globals.css";
 import { AppProviders } from "@/providers/app-providers";
 
 export const metadata: Metadata = {
-  title: "Portfolio CMS Dashboard",
-  description: "Admin dashboard for managing portfolio website content.",
+  title: "Nexus Admin Dashboard",
+  description: "Premium admin dashboard template for managing portfolio website content.",
 };
 
 export default function RootLayout({

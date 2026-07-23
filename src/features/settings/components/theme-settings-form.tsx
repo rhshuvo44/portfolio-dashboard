@@ -10,6 +10,7 @@ import { Label } from "@/components/ui/label";
 import { Slider } from "@/components/ui/slider";
 import { cn } from "@/lib/utils";
 import { THEME_ACCENTS } from "@/constants";
+import { useAccent } from "@/providers/accent-provider";
 import { AllSettings, ThemeAccent } from "@/types/settings";
 
 interface ThemeSettingsFormProps {
@@ -24,6 +25,7 @@ export function ThemeSettingsForm({
   isSubmitting,
 }: ThemeSettingsFormProps) {
   const { theme, setTheme } = useTheme();
+  const { setAccent } = useAccent();
   const [accentColor, setAccentColor] = React.useState<ThemeAccent>(defaultValues.accentColor);
   const [radius, setRadius] = React.useState(defaultValues.radius);
 
@@ -62,7 +64,10 @@ export function ThemeSettingsForm({
                 <button
                   key={accent.value}
                   type="button"
-                  onClick={() => setAccentColor(accent.value)}
+                  onClick={() => {
+                    setAccentColor(accent.value);
+                    setAccent(accent.value);
+                  }}
                   className="flex flex-col items-center gap-1.5"
                 >
                   <span

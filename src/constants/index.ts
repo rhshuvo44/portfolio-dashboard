@@ -30,9 +30,9 @@ export const THEME_ACCENTS: { value: ThemeAccent; label: string; hex: string }[]
   { value: "amber", label: "Amber", hex: "#f59e0b" },
 ];
 
-export const APP_NAME = "Portfolio CMS";
+export const APP_NAME = "Nexus Admin";
 
 export const STORAGE_KEYS = {
-  AUTH_TOKEN: "portfolio_cms_auth_token",
-  AUTH_USER: "portfolio_cms_auth_user",
+  AUTH_TOKEN: "nexus_admin_auth_token",
+  AUTH_USER: "nexus_admin_auth_user",
 } as const;

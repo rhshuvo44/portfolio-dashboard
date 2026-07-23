@@ -24,7 +24,7 @@ export const apiClient = axios.create({
 // Attach access token from localStorage to every request, if present.
 apiClient.interceptors.request.use((config) => {
   if (typeof window !== "undefined") {
-    const token = localStorage.getItem("portfolio_cms_auth_token");
+    const token = localStorage.getItem("nexus_admin_auth_token");
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }

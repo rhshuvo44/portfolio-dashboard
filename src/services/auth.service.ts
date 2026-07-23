@@ -32,13 +32,13 @@ import {
 
 const MOCK_ADMIN: AdminUser = {
   id: "user_1",
-  name: "Ripon Hossain Shuvo",
-  email: "admin@ripon.dev.cv",
+  name: "Admin User",
+  email: "admin@example.com",
   role: "superadmin",
-  avatarUrl: generateAvatarPlaceholder("Ripon Hossain Shuvo", 300),
+  avatarUrl: generateAvatarPlaceholder("Admin User", 300),
 };
 
-const MOCK_PASSWORD = "ChangeMe@123";
+const MOCK_PASSWORD = "demo123";
 
 export async function login(credentials: LoginCredentials): Promise<LoginResponse> {
   await mockDelay(600);

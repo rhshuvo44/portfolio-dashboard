@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { Eye, EyeOff, Loader2, LogIn } from "lucide-react";
+import { Eye, EyeOff, Loader2, LogIn, X } from "lucide-react";
 import { toast } from "sonner";
 
 import { AuthShell } from "@/components/auth/auth-shell";
@@ -28,11 +28,12 @@ export default function LoginPage() {
   const { login } = useAuth();
   const [isSubmitting, setIsSubmitting] = React.useState(false);
   const [showPassword, setShowPassword] = React.useState(false);
+  const [showDemo, setShowDemo] = React.useState(true);
 
   const form = useForm<LoginFormValues>({
     resolver: zodResolver(loginSchema),
     defaultValues: {
-      email: "admin@ripon.dev.cv",
+      email: "admin@example.com",
       password: "",
       remember: true,
     },
@@ -140,11 +141,21 @@ export default function LoginPage() {
             Sign in
           </Button>
 
-          <div className="rounded-md border bg-muted/40 p-3 text-xs text-muted-foreground">
-            <p className="font-medium text-foreground">Demo credentials</p>
-            <p>Email: admin@ripon.dev.cv</p>
-            <p>Password: ChangeMe@123</p>
-          </div>
+          {showDemo && (
+            <div className="relative rounded-md border bg-muted/40 p-3 text-xs text-muted-foreground">
+              <button
+                type="button"
+                onClick={() => setShowDemo(false)}
+                className="absolute right-2 top-2 text-muted-foreground hover:text-foreground"
+                aria-label="Dismiss demo credentials"
+              >
+                <X className="size-3" />
+              </button>
+              <p className="font-medium text-foreground">Demo credentials</p>
+              <p>Email: admin@example.com</p>
+              <p>Password: demo123</p>
+            </div>
+          )}
         </form>
       </Form>
     </AuthShell>
